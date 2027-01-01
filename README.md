@@ -1,8 +1,23 @@
 # Hi, I'm Akeyla Peele-Tembong
 
-**AI Workflow & Automation Architect** · *Humans first, technology second.*
+**AI Strategy & Transformation Leader**
+<br>I turn AI strategy into everyday practice, through workflow design, enablement and change leadership.
 
-I spent 18 years in K-12 education, first as a classroom teacher and then as a learning designer. Now I build AI workflows that take routine checks off people's plates, so writers, editors, reviewers and teachers can spend their time on judgment. Every project here pairs a working tool with the enablement that helps people trust it and use it well.
+*Humans first, technology second.*
+
+Currently: AI Workflow & Automation Architect
+
+I've spent 18 years in K-12 education, first as a classroom teacher, then as a learning designer, and now as an AI architect. Teaching showed me that people change when they feel heard, can practice safely and see their work get better. Building showed me what AI can and can't do. I bring both to AI transformation: choosing the right problems, designing the workflow, setting the guardrails and helping people make it their own.
+
+---
+
+## How I lead
+
+Leadership is influence, with or without a reporting line.
+
+- **Bringing skeptics in:** I led a content refresh with a creative team that had real concerns about AI. I listened first, designed the requirements with them, and kept human approval and creative direction in the workflow.
+- **Building shared practice:** I co-authored an AI problem-solving framework, co-facilitated my company's first AI hackathon with about 50 people, and host weekly AI office hours.
+- **Guiding decisions:** I scope AI requests and recommend whether to enable, reuse or build.
 
 ---
 
@@ -39,10 +54,19 @@ Includes: the skill and a branded review tool, a quick-start guide, data rules, 
 
 ## What I work on
 
-- **AI workflow design:** finding the repetitive work, deciding what AI drafts, what scripts check and what people decide
-- **Evaluation and quality:** checks that sort work before a person sees it, sample runs, and prompt changes tested against a bar set in advance
-- **Enablement:** guides, labs, desk cards, champion programs and rollout plans that help people adopt new tools
+- **AI strategy and prioritization:** finding the problems worth solving, and measuring value without overstating it
+- **Change management and adoption:** champion networks, role-based learning, labs and rollout plans
+- **AI workflow design:** deciding what AI drafts, what scripts check and what people decide
+- **Evaluation and quality:** sample runs, automated checks, and prompt changes tested against a bar set in advance
 - **Governance:** data rules, human review, access and usage tracking, and reversible changes
+
+## Certifications
+
+- AWS Certified AI Business Strategist
+- Microsoft AI Transformation Leader
+- Microsoft Certified: AI Business Professional
+
+---
 
 All three companies are fictional, created for portfolio purposes. The work in them is mine.
 
