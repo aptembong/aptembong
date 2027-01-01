@@ -15,7 +15,7 @@ A bank-wide "AI at Work" intranet hub for a fictional bank, built the way an ena
 
 Includes: a branch staff learning path with a data-rules quiz and a 45-minute session plan, a prompt library, office hours, a responsible-use page with approved tools, a use case library, a nine-department champion network, idea intake with triage, a simulated adoption dashboard with a conservative value calculator, and a 90-day rollout plan.
 
-**[Live hub ↗](https://claude.ai/artifact/JtPofcL5qYif74c1DzjViF)**
+**[Live hub ↗](https://claude.ai/artifact/JtPofcL5qYif74c1DzjViF)** · **[Repository](https://github.com/aptembong/thirteen-stars-ai-hub)**
 
 ### Riverlark Lesson Pipeline
 **K-12 edtech · One brief in. A lesson out.**
